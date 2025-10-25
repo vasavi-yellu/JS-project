@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project</title>
+    <link rel="stylesheet" href="meal finder.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <div class="total_container">
+    <nav>
+        <div id="utensils">
+            <i class="fa-solid fa-utensils" id="utensils_icon"></i>
+            <h3 style="margin-left: 30px;" class="main_heading">MEAL FINDER</h3>
+        </div>
+        <span id="menu_container">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </span>
+    </nav>
+    <div id="second">
+        <input type="text" id="search" class="form-control" placeholder="Search recipes here..">
+        <span id="seach_icon" onclick="fetchsearch()"><i class="fas fa-search "></i></span>
+        <h2>What are your favorite cuisines?</h2>
+        <p>PERSONALIZE YOUR EXPERIENCE</p>
+    </div>
+    <div id="search_fooditems">
+        <div id="header">
+            <h3>MEALS</h3>
+        </div>
+        <div class="fooditems" id="fooditems"></div>
+    </div>
+    <div id="menu">
+        <i id="icon" class="fa-solid fa-circle-xmark" style="color:red;margin-left: 150px; font-size: large;"></i>
+        <li id="list1">Beef</li>
+        <li id="list2">Chicken</li>
+        <li id="list3">Dessert</li>
+        <li id="list4">Lamb</li>
+        <li id="list5">Miscellaneous</li>
+        <li id="list6">Pasta</li>
+        <li id="list7">Pork</li>
+        <li id="list8">Seafood</li>
+        <li id="list9">Side</li>
+        <li id="list10">Starter</li>
+        <li id="list11">Vegan</li>
+        <li id="list12">Vegetarian</li>
+        <li id="list13">Breakfast</li>
+        <li id="list14">Goat</li>
+    </div>
+    <div id="third">
+        <div class="category-info" id="category-info"> </div>
+        <div id="meals-header">
+            <h3>MEALS</h3>
+        </div>
+        <div class="meals-grid" id="meals-grid"></div>
+    </div>
+    <div id="fourth">
+        <div id="meal_inform"></div>
+
+    </div>
+    <div id="fifth">
+        <div id="meal_individual"></div>
+    </div>
+    <div id="sixth">
+        <h2 style="text-decoration: underline chocolate; margin: 20px 0px 20px 10px;">CATEGORIES</h2>
+        <div id="category"></div>
+    </div>
+    </div>
+    <script src="meal finder.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,4 @@
+p:first-child::first-letter{
+    color: red;
+}
+

@@ -1,0 +1,29 @@
+body{
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: palevioletred;
+}
+.counter-container{
+    background-color: lightseagreen;
+    padding: 40px;
+    border-radius: 10px;
+    width: 400px;
+    position: absolute;
+    top: 250px;
+    left: 150px;
+}
+textarea{
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px;
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+.counter-info{
+    display: flex;
+    justify-content: space-between;
+    color: black;
+}

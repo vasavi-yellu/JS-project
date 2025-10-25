@@ -1,0 +1,87 @@
+body{
+    background-color: blueviolet;
+}
+.vasavi{
+    width: 1449px;
+    display: flex ;
+    flex-wrap: wrap; 
+     /*justify-content: space-between;  */
+
+
+   
+}
+.box{
+    width: 350px;
+    height: 385px;
+    border: 1px solid red;
+    background-color: aqua;
+    border-bottom-right-radius: 15px;
+    border-bottom-left-radius: 15px;
+    background-image: url("3D-HD-Nature-Images-Screen-Download.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-right: 10px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    margin-bottom: 10px;
+
+}
+button{
+    border: 1px solid violet;
+    color: darkblue;
+}
+/*img{
+width:400px;
+height:200px;
+}*/
+#amma{
+    position: relative;
+    width: 350px;
+    top: 230px;
+    left:3px;
+
+}
+.box1{
+    position: relative;
+    top: 230px;
+    left: 3px;
+}
+.box2{
+    position: relative;
+    top:230px;
+    left:81px;
+
+}
+.vanitha{
+    background-image: url("https://tse3.mm.bing.net/th?id=OIP.gDiq4ap7eGU_F2dolJ65sQHaEK&pid=Api&P=0&h=180.jpg");
+}
+.sneha{
+    background-image: url("https://tse2.mm.bing.net/th?id=OIP.36QKk746Yv-0DUvM3SCdigHaEK&pid=Api&P=0&h=180.jpg");
+}
+.sravanthi{
+    background-image: url("https://tse1.mm.bing.net/th?id=OIP.jHvTOSF7924Ah63W7mozxQHaEo&pid=Api&P=0&h=180.jpg");
+}
+.silpa{
+    background-image: url("Wallpaper_\ \(5\)\(freehqwallpapers.blogspot.com\).jpg");
+    
+}
+.bhumika{
+    background-image: url("https://tse4.mm.bing.net/th?id=OIP.Mvcr0QDsGXOx29cSBfXd6AHaE7&pid=Api&P=0&h=180.jpg");
+
+}
+.leena{
+    background-image: url("https://tse2.mm.bing.net/th?id=OIP.TGXZa4SXapyjQl-eBoT7egHaEK&pid=Api&P=0&h=180.jpg");
+}
+.style{
+    background-image: url("http://www.pixelstalk.net/wp-content/uploads/2016/08/Beautiful-nature-cool-images-background-hd.jpg");
+}
+.b1{
+    background-image: url("https://www.pixelstalk.net/wp-content/uploads/2016/07/3D-Images-Nature-download.jpg");
+
+}
+.b2{
+    background-image: url("http://getwallpapers.com/wallpaper/full/d/6/e/292070.jpg");
+    position: relative;
+    left: 400px;
+
+}
